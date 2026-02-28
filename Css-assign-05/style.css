@@ -1,0 +1,212 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+h1{
+    padding: 10px;
+    background-color: black;
+    color: whitesmoke;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+h2{
+    padding: 10px;
+    background-color: rgb(102, 53, 53);
+    color: rgb(236, 226, 226);
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+.parent-1{
+    width: 800px;
+    height: 200px;
+    position: relative;
+    /* padding: 10px; */
+    margin: 10px;
+    background-color: #75a0c5;
+}
+.parent-1 .child{
+    width: 150px;
+    height: 150px;
+    margin: 10px;
+    border-radius: 50%;
+    border: 2px solid rgb(26, 23, 23);
+
+}
+.child-1{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: #001f3d;
+} 
+.child-2{
+    position: absolute;
+    top: 10px;
+    left: 100px;
+    background-color: #002952;
+}
+.child-3{
+    position: absolute;
+    top: 10px;
+    left: 180px;
+    background-color: #003366;
+} 
+.child-4{
+    position: absolute;
+    top: 10px;
+    left: 260px;
+    background-color: #003d7a;
+} 
+.child-5{
+    position: absolute;
+    top: 10px;
+    left: 340px;
+    background-color: #00478f;
+} 
+.child-6{
+    position: absolute;
+    top: 10px;
+    left: 420px;
+    background-color: #0058a3;
+} 
+.child-7{
+    position: absolute;
+    top: 10px;
+    left: 500px;
+    background-color: #005cb8;
+} 
+.child-8{
+    position: absolute;
+    top: 10px;
+    left: 580px;
+    background-color: #0068cc;
+} 
+.parent-01{
+    width: 800px;
+    height: 200px;
+    position: relative;
+    /* padding: 10px; */
+    margin: 10px;
+    background-color: #529161;
+}
+.parent-01 .child{
+    width: 150px;
+    height: 150px;
+    margin: 10px;
+    /* border-radius: 30%; */
+    border: 3px solid rgb(26, 23, 23);
+
+}
+.child-11{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    clip-path: polygon(30% 0%, 70% 0%, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0% 70%, 0% 30%);
+    background-color: #06170e;
+} 
+.child-22{
+    position: absolute;
+    top: 10px;
+    left: 100px;
+    clip-path: polygon(30% 0%, 70% 0%, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0% 70%, 0% 30%);
+    background-color: #092215;
+}
+.child-33{
+    position: absolute;
+    top: 10px;
+    left: 180px;
+    clip-path: polygon(30% 0%, 70% 0%, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0% 70%, 0% 30%);
+    background-color: #0c2d1c;
+} 
+.child-44{
+    position: absolute;
+    top: 10px;
+    left: 260px;
+    clip-path: polygon(30% 0%, 70% 0%, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0% 70%, 0% 30%);
+    background-color: #0f3923;
+} 
+.child-55{
+    position: absolute;
+    top: 10px;
+    left: 340px;
+    clip-path: polygon(30% 0%, 70% 0%, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0% 70%, 0% 30%);
+    background-color: #124429;
+} 
+.child-66{
+    position: absolute;
+    top: 10px;
+    left: 420px;
+    clip-path: polygon(30% 0%, 70% 0%, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0% 70%, 0% 30%);
+    background-color: #154f30;
+} 
+.child-77{
+    position: absolute;
+    top: 10px;
+    left: 500px;
+    clip-path: polygon(30% 0%, 70% 0%, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0% 70%, 0% 30%);
+    background-color: #185a37;
+}
+.child-88{
+    position: absolute;
+    top: 10px;
+    left: 580px;
+    clip-path: polygon(30% 0%, 70% 0%, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0% 70%, 0% 30%);
+    background-color: #1b663e;
+} 
+
+/* USE OF Z-INDEX */
+.boxes{
+    width: 400px;
+    height: 330px;
+    margin: 10px;
+    position: relative;
+    color: white;
+    background-color: #3d251e;
+}
+.boxes .box{
+    width: 200px;
+    height: 150px;
+    border: 2px solid black;
+    border-radius: 50%;
+}
+.box-1{
+    position: absolute;
+    top: 20px;
+    left: 30px;
+    background-color: #4c3228;
+    z-index: 1;
+}
+.box-2{
+    position: absolute;
+   top: 90px;
+   left: 100px;
+   text-align: center;
+    background-color: #5b3e31;
+    z-index: 3;
+}
+.box-3{
+    position: absolute;
+    top: 160px;
+    left: 170px;
+    background-color: #6a4a3a;
+    z-index: 2;
+}
+.btn-fixed{
+    width: 100px;
+    height: 100px;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 30px 20px;
+    background-color: #330066;
+    color: wheat;
+    text-align: center;
+    font-size: 25px;
+    font-weight: bolder;
+    border: 4px solid #6F2DA8;
+    border-radius: 8%;
+}
+
+
+
